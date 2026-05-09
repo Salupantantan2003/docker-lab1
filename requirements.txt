@@ -1,0 +1,2 @@
+# No external dependencies for this simple app
+# Add flask here if instructed by your professor
